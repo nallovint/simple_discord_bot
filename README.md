@@ -1,7 +1,7 @@
 Create a `.env` file like this:
 
 ```bash
-DISCORD_TOKEN=MTE2MjA2MDI4MzE5NjQ4OTg0MA.GrI__K.gA7KLxUj23Dai8Ei1jQ-JJ3XDaiCqlPbpoOJ_4
+DISCORD_TOKEN=<DISCORD TOKEN>
 BOT_PREFIX=!
 DEBUG=True
 ```
